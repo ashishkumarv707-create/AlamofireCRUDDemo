@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="tab-root">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+    </dependencies>
+    <scenes>
+        <scene sceneID="tab-scene">
+            <objects>
+                <tabBarController id="tab-root" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" id="tab-bar"/>
+                    <connections>
+                        <segue destination="nav-get" kind="relationship" relationship="viewControllers" id="rel-get"/>
+                        <segue destination="nav-post" kind="relationship" relationship="viewControllers" id="rel-post"/>
+                        <segue destination="nav-put" kind="relationship" relationship="viewControllers" id="rel-put"/>
+                        <segue destination="nav-delete" kind="relationship" relationship="viewControllers" id="rel-delete"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="tab-first" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+        <scene sceneID="nav-get-scene">
+            <objects>
+                <navigationController id="nav-get" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="GET" image="list.bullet" catalog="system" id="item-get"/>
+                    <navigationBar key="navigationBar" id="bar-get"/>
+                    <connections><segue destination="get-vc" kind="relationship" relationship="rootViewController" id="root-get"/></connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="first-get" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+        <scene sceneID="get-scene">
+            <objects>
+                <viewController id="get-vc" customClass="GetAPIViewController" customModule="AlamofireCRUDDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="get-view"><rect key="frame" x="0.0" y="0.0" width="393" height="852"/><autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/><viewLayoutGuide key="safeArea" id="get-safe"/></view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="get-first" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+        <scene sceneID="nav-post-scene">
+            <objects>
+                <navigationController id="nav-post" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="POST" image="plus.circle" catalog="system" id="item-post"/>
+                    <navigationBar key="navigationBar" id="bar-post"/>
+                    <connections><segue destination="post-vc" kind="relationship" relationship="rootViewController" id="root-post"/></connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="first-post" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+        <scene sceneID="post-scene">
+            <objects>
+                <viewController id="post-vc" customClass="PostAPIViewController" customModule="AlamofireCRUDDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="post-view"><rect key="frame" x="0.0" y="0.0" width="393" height="852"/><autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/><viewLayoutGuide key="safeArea" id="post-safe"/></view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="post-first" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+        <scene sceneID="nav-put-scene">
+            <objects>
+                <navigationController id="nav-put" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="PUT" image="pencil" catalog="system" id="item-put"/>
+                    <navigationBar key="navigationBar" id="bar-put"/>
+                    <connections><segue destination="put-vc" kind="relationship" relationship="rootViewController" id="root-put"/></connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="first-put" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+        <scene sceneID="put-scene">
+            <objects>
+                <viewController id="put-vc" customClass="PutAPIViewController" customModule="AlamofireCRUDDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="put-view"><rect key="frame" x="0.0" y="0.0" width="393" height="852"/><autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/><viewLayoutGuide key="safeArea" id="put-safe"/></view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="put-first" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+        <scene sceneID="nav-delete-scene">
+            <objects>
+                <navigationController id="nav-delete" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="DELETE" image="trash" catalog="system" id="item-delete"/>
+                    <navigationBar key="navigationBar" id="bar-delete"/>
+                    <connections><segue destination="delete-vc" kind="relationship" relationship="rootViewController" id="root-delete"/></connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="first-delete" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+        <scene sceneID="delete-scene">
+            <objects>
+                <viewController id="delete-vc" customClass="DeleteAPIViewController" customModule="AlamofireCRUDDemo" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="delete-view"><rect key="frame" x="0.0" y="0.0" width="393" height="852"/><autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/><viewLayoutGuide key="safeArea" id="delete-safe"/></view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="delete-first" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+    </scenes>
+    <resources/>
+</document>
